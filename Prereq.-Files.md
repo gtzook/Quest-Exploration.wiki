@@ -1,6 +1,6 @@
 **Prerequisite Files**
 For connecting to Oculus:
-* adb (https://developer.android.com/studio/releases/platform-tools, https://www.androidrecovery.com/blog/install-use-adb-windows.html)
+* adb (https://developer.android.com/studio/releases/platform-tools, https://www.androidrecovery.com/blog/install-use-adb-windows.html). Add the installed
 
 For building Unity Project:
 
