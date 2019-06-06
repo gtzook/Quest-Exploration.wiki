@@ -10,6 +10,7 @@ For building Unity Project:
 
 For interfacing with Vibrotactors:
 
+* MOTU drivers and discovery app. (http://motu.com/proaudio/index.html).
 * PortAudio with ASIO enabled
 * MEL
 * TactorFX
